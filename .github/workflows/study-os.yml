@@ -682,8 +682,8 @@ jobs:
            <div className="card">
             <label>Actual Study Hours *<input inputMode="decimal" value={f.hours} onChange={(e) => setF({ ...f, hours: e.target.value })} /></label>
             <div className="row">
-             <label>Revision<select value={f.rev} onChange={(e) => setF({ ...f, rev: e.target.value })}><option value="">–</option>{YNP.map((y) => <option key={y}>{y}</option>)}</select></l
-             <label>DPP<select value={f.dpp} onChange={(e) => setF({ ...f, dpp: e.target.value })}><option value="">–</option>{YNP.map((y) => <option key={y}>{y}</option>)}</select></lab
+             <label>Revision<select value={f.rev} onChange={(e) => setF({ ...f, rev: e.target.value })}><option value="">–</option>{YNP.map((y) => <option key={y}>{y}</option>)}</select></label>
+             <label>DPP<select value={f.dpp} onChange={(e) => setF({ ...f, dpp: e.target.value })}><option value="">–</option>{YNP.map((y) => <option key={y}>{y}</option>)}</select></label>
             </div>
             <label>Pending reasons<textarea value={f.pending} onChange={(e) => setF({ ...f, pending: e.target.value })} /></label>
             <label>Carry-forward tasks<textarea value={f.carry} onChange={(e) => setF({ ...f, carry: e.target.value })} /></label>
